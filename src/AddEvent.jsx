@@ -62,7 +62,7 @@ export default function AddEvent(props) {
         onChange={(e) => setType(e.target.value)}
         style={styles.input}
       >
-        <option>Conférence</option>
+        <option>Conference</option>
         <option>Atelier</option>
         <option>Personnel</option>
       </select>
